@@ -5,6 +5,36 @@
     android:id="@+id/nav_graph"
     app:startDestination="@id/moviesFragment">
 
+    <fragment
+        android:id="@+id/moviesFragment"
+        android:name="com.android.fragmentsapp.ui.movies.MoviesFragment"
+        android:label="Movies"
+        tools:layout="@layout/fragment_movies">
+        <action
+            android:id="@+id/action_moviesFragment_to_detailMovieFragment"
+            app:destination="@id/detailMovieFragment" />
+    </fragment>
 
+    <fragment
+        android:id="@+id/detailMovieFragment"
+        android:name="com.android.fragmentsapp.ui.detailmovie.DetailMovieFragment"
+        android:label="Movie Detail"
+        tools:layout="@layout/fragment_detail_movie" />
+
+    <fragment
+        android:id="@+id/foodsFragment"
+        android:name="com.android.fragmentsapp.ui.foods.FoodsFragment"
+        android:label="Foods"
+        tools:layout="@layout/fragment_foods">
+        <action
+            android:id="@+id/action_foodsFragment_to_detailFoodFragment"
+            app:destination="@id/detailFoodFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFoodFragment"
+        android:name="com.android.fragmentsapp.ui.detailfood.DetailFoodFragment"
+        android:label="Food Detail"
+        tools:layout="@layout/fragment_detail_food" />
 
 </navigation>
